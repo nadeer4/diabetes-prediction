@@ -1,5 +1,7 @@
 # Diabetes Risk Model: Nested Cross-Validation, External Validation and a Risk Calculator
 
+[![Open the risk calculator](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://diabetes-prediction-dak5xlxx6qywwaxnalfn8e.streamlit.app/)
+
 Can routine clinical measurements flag people at risk of type 2 diabetes well enough to be useful for **screening**?
 
 **Data:**
@@ -100,6 +102,8 @@ The AUC is **higher** than on Pima data, but that is case mix, not a better mode
 ![External decision curve](images/external_decision_curve.png)
 
 ## Interactive risk calculator
+
+**[Try it live in your browser](https://diabetes-prediction-dak5xlxx6qywwaxnalfn8e.streamlit.app/)**, or run it locally:
 
 ```bash
 streamlit run app.py
