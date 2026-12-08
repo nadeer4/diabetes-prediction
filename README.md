@@ -2,8 +2,6 @@
 
 Can routine clinical measurements flag people at risk of type 2 diabetes well enough to be useful for **screening**?
 
-I first built this as a simple notebook: drop rows, fit a classifier, report accuracy. Looking back, that approach had real problems. It treated impossible zeros as real values, judged models on one lucky split, and reported 74% accuracy while missing half of the diabetic patients. I rebuilt the project from scratch as a clinical prediction model with proper validation, statistical testing, calibration and decision analysis.
-
 **Data:** Pima Indians Diabetes Database (NIDDK). 768 women aged 21 or older, 8 clinical features, and 268 diabetes cases (35%).
 
 ---
