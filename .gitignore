@@ -4,3 +4,6 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Raw NHANES downloads (rebuilt by src/nhanes.py)
+data/nhanes_raw/
