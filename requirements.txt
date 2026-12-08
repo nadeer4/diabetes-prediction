@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+scikit-learn>=1.6
+statsmodels
+shap
+matplotlib
+jupyter
+pytest
